@@ -88,6 +88,52 @@
       "changeable": 1
     },
     {
+       "key": "qq",
+      "name": "腾讯视频",
+      "playerType": 2,
+      "type": 3,
+      "api": "https://aaa.69mini.com/store/drpy_libs/drpy2.min.js",
+      "ext": "https://app.69mini.com/js/qq.js"
+    },
+    {
+ "key": "bl",
+      "name": "哔哩视频",
+      "playerType": "1",
+      "type": 3,
+      "api": "https://aaa.69mini.com/store/drpy_libs/drpy2.min.js",
+      "ext": "https://app.69mini.com/lib1/bili.js"
+    },
+    {
+      "key": "csp_iqiyi",
+      "name": "奇艺视频",
+      "type": 3,
+      "api": "csp_iqiyi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gitee.com/TVBOX39/BOX/raw/master/官源.jar"
+    },
+    {
+      "key": "csp_mgtv",
+      "name": "芒果视频",
+      "type": 3,
+      "api": "csp_mgtv",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gitee.com/TVBOX39/BOX/raw/master/官源.jar"
+    },
+    {
+      "key": "csp-youku",
+      "name": "优酷视频",
+      "type": 3,
+      "api": "csp_youku",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gitee.com/TVBOX39/BOX/raw/master/官源.jar"
+    },
+    {
 "key" : "Osstexll",
       "name" : "八戒┃App",
       "type" : 3,
@@ -503,52 +549,7 @@
         {
 
       
- "key": "qq",
-      "name": "腾讯视频",
-      "playerType": 2,
-      "type": 3,
-      "api": "https://aaa.69mini.com/store/drpy_libs/drpy2.min.js",
-      "ext": "https://app.69mini.com/js/qq.js"
-    },
-    {
- "key": "bl",
-      "name": "哔哩视频",
-      "playerType": "1",
-      "type": 3,
-      "api": "https://aaa.69mini.com/store/drpy_libs/drpy2.min.js",
-      "ext": "https://app.69mini.com/lib1/bili.js"
-    },
-    {
-      "key": "csp_iqiyi",
-      "name": "奇艺视频",
-      "type": 3,
-      "api": "csp_iqiyi",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://gitee.com/TVBOX39/BOX/raw/master/官源.jar"
-    },
-    {
-      "key": "csp_mgtv",
-      "name": "芒果视频",
-      "type": 3,
-      "api": "csp_mgtv",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://gitee.com/TVBOX39/BOX/raw/master/官源.jar"
-    },
-    {
-      "key": "csp-youku",
-      "name": "优酷视频",
-      "type": 3,
-      "api": "csp_youku",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://gitee.com/TVBOX39/BOX/raw/master/官源.jar"
-    },
-    {
+
       "key": "柠檬22",
       "name": "免费┆资源1",
       "type": 3,
